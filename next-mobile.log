@@ -1,0 +1,17 @@
+
+> frontend@1.0.0 dev
+> next dev --turbopack -H 0.0.0.0 -p 3002
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3002
+- Network:       http://0.0.0.0:3002
+✓ Ready in 3.4s
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          13612
+- Dir:          D:\AI Product Application\product-development-repo\frontend
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 13612 /F to stop it.
+[?25h
